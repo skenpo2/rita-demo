@@ -1,5 +1,7 @@
-const name = 'Anita';
+const name = 'Micheal';
+const age = 35;
+const color = 'red';
 
-console.log('hello', name);
-
-console.log('bye for now');
+console.log(name);
+console.log(age);
+console.log(color);
